@@ -1,9 +1,7 @@
-# Portfolio summary
+# Portfolio copy (after this repository is actually published)
 
-**Money Alphabet — Currency-Inspired Typeface**
+**Money Alphabet — Currency-Inspired Typeface | 2026**
 
-Masoud Najafzadeh — project concept and glyph selection; AI-assisted engineering and validation.
+Conceived and developed an experimental currency-inspired typeface using an AI-assisted Python/FontTools workflow. Defined 26 letterforms, implemented 95 printable ASCII mappings and 512 OpenType GPOS kerning pairs in a private prototype, and validated it in Microsoft Word. Published a reproducible 16-letter public source preview with explicit third-party rights boundaries.
 
-Developed an experimental currency-inspired typeface and a reproducible Python/FontTools workflow, with 26 letterforms, 95 printable ASCII mappings and 512 GPOS kerning pairs in a locally tested private prototype. Prepared a rights-filtered 16-letter public preview and documented its release boundary. Full public redistribution is pending rights review.
-
-Project: https://github.com/masoudnk/MoneyAlphabet
+Do not describe the complete typeface as publicly released until the rights review is resolved and it is actually released.

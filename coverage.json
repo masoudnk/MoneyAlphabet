@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0",
+  "source_prototype_version": "1.3.1",
+  "included_letters": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "K",
+    "N",
+    "O",
+    "P",
+    "R",
+    "S",
+    "T",
+    "W",
+    "Y"
+  ],
+  "withheld_letters": [
+    "A",
+    "I",
+    "J",
+    "L",
+    "M",
+    "Q",
+    "U",
+    "V",
+    "X",
+    "Z"
+  ],
+  "printable_ascii_mappings": 75,
+  "kerning_pairs": 179
+}
